@@ -1,0 +1,63 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tag--small {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.tag--medium {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+.tag--default {
+  background-color: #e0e0e0;
+  color: #333333;
+}
+
+.tag--primary {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+.tag--success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.tag--warning {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.tag--danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.tag__label {
+  display: inline;
+}
+
+.tag__remove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: inherit;
+  padding: 0;
+  margin: 0 -0.25rem 0 0;
+  transition: all 0.2s ease;
+}
+
+.tag__remove:hover {
+  opacity: 0.7;
+}

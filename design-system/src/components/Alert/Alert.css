@@ -1,0 +1,70 @@
+.alert {
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 4px solid;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.alert__content {
+  flex: 1;
+}
+
+.alert__title {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.alert__description {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.alert--info {
+  background-color: #d1ecf1;
+  border-left-color: #0c5460;
+  color: #0c5460;
+}
+
+.alert--success {
+  background-color: #d4edda;
+  border-left-color: #155724;
+  color: #155724;
+}
+
+.alert--warning {
+  background-color: #fff3cd;
+  border-left-color: #856404;
+  color: #856404;
+}
+
+.alert--danger {
+  background-color: #f8d7da;
+  border-left-color: #721c24;
+  color: #721c24;
+}
+
+.alert__close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: inherit;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.alert__close:hover {
+  opacity: 0.7;
+}

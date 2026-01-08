@@ -1,0 +1,49 @@
+.tabs {
+  width: 100%;
+}
+
+.tabs__list {
+  display: flex;
+  border-bottom: 2px solid #e0e0e0;
+  gap: 0;
+}
+
+.tabs__trigger {
+  padding: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #666666;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: all 0.2s ease;
+}
+
+.tabs__trigger:hover {
+  color: #333333;
+}
+
+.tabs__trigger--active {
+  color: #007bff;
+  border-bottom-color: #007bff;
+}
+
+.tabs__content {
+  padding: 1.5rem 0;
+  animation: tabs-fade 0.2s ease;
+}
+
+.tabs__pane {
+  animation: tabs-fade 0.2s ease;
+}
+
+@keyframes tabs-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

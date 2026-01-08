@@ -1,0 +1,51 @@
+.switch-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.switch-input {
+  display: none;
+}
+
+.switch-label {
+  display: block;
+  width: 50px;
+  height: 28px;
+  background-color: #ccc;
+  border-radius: 14px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.switch-input:checked + .switch-label {
+  background-color: #28a745;
+}
+
+.switch-input:disabled + .switch-label {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.switch-thumb {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: all 0.3s ease;
+}
+
+.switch-input:checked + .switch-label .switch-thumb {
+  left: 24px;
+}
+
+.switch-text {
+  font-size: 0.95rem;
+  color: #333333;
+  user-select: none;
+}
